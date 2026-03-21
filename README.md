@@ -800,6 +800,6 @@ Planned features:
 
 ---
 
-**Built with ❤️ using AI**
+**Built by TEAM RED CORE DOMINION**
 
 Start generating professional websites in minutes, not days!
