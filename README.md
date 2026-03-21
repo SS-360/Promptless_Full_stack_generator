@@ -1,6 +1,150 @@
-# Promptless NextGen - ENHANCED EDITION 🚀
+# Promptless Full Stack Creator - ENHANCED EDITION 🚀
 
 > AI-Powered Website Generator with 3x More Files and Professional Features
+
+## ✨ Features
+
+- 🤖 **Local LLM Support** - Run completely offline with Ollama
+- 🌑 **Dark Techy Design** - Professional UI with neon accents
+- ⚡ **Multiple Models** - Llama 3.1 8B, Llama 3.2 3B, Qwen 2.5, Gemma 2 9B
+- 🚫 **No Prompts Required** - Just select features
+- 🎨 **Modern UI** - Glassmorphism, gradients, animations
+- 🏗️ **Full-Stack** - React + TypeScript + FastAPI
+- 📦 **Production Ready** - Deploy anywhere
+- 🔒 **Privacy First** - All processing can be done locally
+
+## 🤖 Supported Models
+
+### Local Models (via Ollama - FREE)
+- **Qwen 2.5 Coder 14B** - Best for code generation (~8GB)
+- **Llama 3.1 8B** - Strong general purpose (~5GB)
+- **Llama 3.2 3B** - Fast & efficient (~2GB)
+- **Gemma 2 9B** - Balanced performance (~5GB)
+- **Code Llama 13B** - Specialized for coding (~7GB)
+
+### API Models (Optional - Paid)
+- **Claude Sonnet 4** - Most capable (requires Anthropic API key)
+- **GPT-4** - Creative & versatile (requires OpenAI API key)
+
+## 📋 Prerequisites
+
+### Required
+1. **Python 3.9+**: https://www.python.org/downloads/
+2. **Node.js 18+**: https://nodejs.org/
+3. **Ollama** (for local models): https://ollama.ai/download
+
+### Optional
+- Anthropic API key (for Claude)
+- OpenAI API key (for GPT-4)
+
+## 🚀 Quick Start
+
+### Step 1: Install Ollama (for local models)
+
+**Windows:**
+```bash
+# Download and install from: https://ollama.ai/download
+# Or use winget:
+winget install Ollama.Ollama
+```
+
+**macOS:**
+```bash
+brew install ollama
+```
+
+**Linux:**
+```bash
+curl -fsSL https://ollama.ai/install.sh | sh
+```
+
+### Step 2: Pull Your Preferred Model
+
+Choose one or more models to download:
+
+```bash
+# Recommended: Best for code generation
+ollama pull qwen2.5-coder:14b
+
+# Alternative: Fast and efficient
+ollama pull llama3.2:3b
+
+# Alternative: Strong general purpose
+ollama pull llama3.1:8b
+
+# Alternative: Balanced performance
+ollama pull gemma2:9b
+
+# Alternative: Specialized for coding
+ollama pull codellama:13b
+```
+
+### Step 3: Start Ollama Server
+
+```bash
+ollama serve
+```
+
+Keep this terminal window open. Ollama will run on `http://localhost:11434`
+
+### Step 4: Setup Project
+
+**Windows:**
+1. Extract the ZIP file
+2. Double-click `SETUP_WINDOWS.bat`
+3. (Optional) Create `backend\.env` file for API models:
+   ```
+   ANTHROPIC_API_KEY=sk-ant-your-key-here
+   OPENAI_API_KEY=sk-your-key-here
+   OLLAMA_BASE_URL=http://localhost:11434
+   ```
+
+**macOS/Linux:**
+```bash
+# Backend setup
+cd backend
+python3 -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+
+# Frontend setup
+cd ../frontend
+npm install
+```
+
+### Step 5: Start the Application
+
+**Option A: Using Batch Files (Windows)**
+1. Double-click `START_BACKEND.bat`
+2. Double-click `START_FRONTEND.bat`
+
+**Option B: Manual Start**
+
+Terminal 1 - Backend:
+```bash
+cd backend
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+python run.py
+```
+
+Terminal 2 - Frontend:
+```bash
+cd frontend
+npm run dev
+```
+
+### Step 6: Open Application
+
+Open your browser and navigate to: **http://localhost:5173**
+
+## 🎯 How to Use
+
+1. **Select Website Type** - Choose from e-commerce, blog, portfolio, SaaS, etc.
+2. **Pick Features** - Select from the word pile (no typing needed!)
+3. **Choose Model** - Select your preferred local LLM or API model
+4. **Upload Assets** (Optional) - Add logo, images, content files
+5. **Generate** - Click generate and wait
+6. **Download** - Get your complete website as a ZIP file
 
 ## What's New in Enhanced Edition? ✨
 
